@@ -9,3 +9,5 @@ Please write the command:
 `pip install opencv-python`
 ## The code was run by Pycharm
 To download [https://drive.google.com/file/d/1pomC9Zw178nxgNOrpemaQfSH8rSVyMBD/view](https://drive.google.com/file/d/1pomC9Zw178nxgNOrpemaQfSH8rSVyMBD/view)
+
+After that, the **Completed file** is opened and the program works correctly.
